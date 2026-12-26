@@ -1,9 +1,17 @@
-# yapword-voice-eval-case-study
+<h1 align="center">yapword-voice-eval-case-study</h1>
 
-[![CI](https://github.com/abouchard11/yapword-voice-eval-case-study/actions/workflows/ci.yml/badge.svg)](https://github.com/abouchard11/yapword-voice-eval-case-study/actions/workflows/ci.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23503120.svg)](https://doi.org/10.5281/zenodo.23503120)
+<p align="center">
+  <a href="https://github.com/abouchard11/yapword-voice-eval-case-study/actions/workflows/ci.yml"><img src="https://github.com/abouchard11/yapword-voice-eval-case-study/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://doi.org/10.5281/zenodo.23503120"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23503120.svg" alt="DOI"></a>
+</p>
 
-**Benchmarking a generative character when there's nothing to diff against.**
+<p align="center"><b>Benchmarking a generative character when there's nothing to diff against.</b></p>
+
+<p align="center">
+  <a href="https://yapword.com">Live product</a> ·
+  <a href="https://apps.apple.com/us/app/yapword-ai-word-game/id6774829903">iPhone app</a> ·
+  <a href="https://midnightdev.dev/build-room">Engineering workfolio</a>
+</p>
 
 Yapword is a daily word game with a persistent AI character. A deterministic rules engine owns
 the board, the score, and the outcome. The model owns the voice — reactions to each guess,
