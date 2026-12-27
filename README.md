@@ -9,11 +9,11 @@
 
 <p align="center">
   <a href="https://yapword.com">Live product</a> ·
-  <a href="https://apps.apple.com/us/app/yapword-ai-word-game/id6774829903">iPhone app</a> ·
+  <a href="https://apps.apple.com/us/app/yapword-talking-ai-word-game/id6774829903">iPhone app</a> ·
   <a href="https://midnightdev.dev/build-room">Engineering workfolio</a>
 </p>
 
-Yapword is a daily word game with a persistent AI character. A deterministic rules engine owns
+YapWord is a daily word game with a persistent AI character. A deterministic rules engine owns
 the board, the score, and the outcome. The model owns the voice — reactions to each guess,
 contextual hints, relationship memory, and the postgame roast.
 
@@ -108,7 +108,7 @@ nothing at any setting — [`docs/leak-safety.md`](docs/leak-safety.md).
   extracted from a shipped product, built on the same injectable design.
 
 [Live product](https://yapword.com) ·
-[iPhone app](https://apps.apple.com/us/app/yapword-ai-word-game/id6774829903) ·
+[iPhone app](https://apps.apple.com/us/app/yapword-talking-ai-word-game/id6774829903) ·
 [Engineering workfolio](https://midnightdev.dev/build-room)
 
 ## Rights
